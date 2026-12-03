@@ -1,4 +1,5 @@
 # Neural Network From Scratch (NumPy)
+Built by [Abhijay Nayak](https://github.com/Abj182)
 
 A small neural network built from scratch with only NumPy, with no PyTorch or TensorFlow. It learns the **XOR** function and is meant to show how every part of a neural network works under the hood.
 
@@ -105,3 +106,6 @@ python nn.py
 
 - Rebuild the same network in PyTorch to see how autograd replaces the hand-written backward pass.
 - Train on a real dataset such as MNIST.
+
+## License
+MIT License. See the LICENSE file for details.
