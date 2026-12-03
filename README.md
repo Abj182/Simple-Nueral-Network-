@@ -90,7 +90,7 @@ Final predictions:
 
 ```bash
 pip install numpy
-python xor_nn.py
+python nn.py
 ```
 
 ## Experiments to try
